@@ -10,15 +10,28 @@ body {
   color: #333;
 }
 
+/* Mobile */
 @media(max-width: 767px) {
   .container {
   padding: 10px;
   }
 }
-
-@media(mid-width: 1024px) and (max-width: 1439px) {
+/* Tablet */
+@media(min-width: 768px) and (max-width: 1023px) {
+  .container {
+  padding: 20px;
+  }
+}
+/* Desktop */
+@media(min-width: 1024px) and (max-width: 1439px) {
   .container {
   padding: 30px;
+  }
+}
+/* Extra Large */
+@media(min-width: 1440px) {
+  .container {
+  padding: 40px;
   }
 }
 
